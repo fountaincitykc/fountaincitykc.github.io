@@ -1,5 +1,5 @@
 {
-  "format_on_save": "on",
+  "format_on_save": "off",
   /* Treat everything in the layouts directory as go templates */
   "file_types": {
     "Go HTML Template": ["**/layouts/**"],

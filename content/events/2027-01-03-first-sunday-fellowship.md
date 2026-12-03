@@ -3,7 +3,7 @@ title: First Sunday Fellowship
 date: 2027-01-03
 expiryDate: 2027-01-04
 params:
-  time: Directly after service
+  time: Directly After Service
   featured: false
   image: /media/events/img1-red.svg
 ---
